@@ -55,6 +55,7 @@
 [![MusselDiagram](https://usausa.github.io/usausa/repo/mussel-diagram.svg)](https://github.com/usausa/mussel-diagram)
 [![MusselChart](https://usausa.github.io/usausa/repo/mussel-chart.svg)](https://github.com/usausa/mussel-chart)
 [![MusselCalendar](https://usausa.github.io/usausa/repo/mussel-calendar.svg)](https://github.com/usausa/mussel-calendar)
+[![MusselGantt](https://usausa.github.io/usausa/repo/mussel-gantt.svg)](https://github.com/usausa/mussel-gantt)
 [![ClamGrid](https://usausa.github.io/usausa/repo/clam-grid.svg)](https://github.com/usausa/clam-grid)
 [![ClamCalendar](https://usausa.github.io/usausa/repo/clam-calendar.svg)](https://github.com/usausa/clam-calendar)
 [![ClamGauge](https://usausa.github.io/usausa/repo/clam-gauge.svg)](https://github.com/usausa/clam-gauge)

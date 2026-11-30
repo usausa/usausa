@@ -181,6 +181,10 @@
           "label": "MusselCalendar"
         },
         {
+          "name": "mussel-gantt",
+          "label": "MusselGantt"
+        },
+        {
           "name": "clam-grid",
           "label": "ClamGrid"
         },
@@ -270,6 +274,10 @@
           "label": "RaspberryDotNet"
         },
         {
+          "name": "devicelib-battery",
+          "label": "Device battery library"
+        },
+        {
           "name": "devicelib-wfwattch2",
           "label": "RS-WFWATTCH2 library"
         },
@@ -280,10 +288,6 @@
         {
           "name": "devicelib-vudials",
           "label": "Streacom VU1 library"
-        },
-        {
-          "name": "devicelib-battery",
-          "label": "Device battery library"
         },
         {
           "name": "patlite-tool",
