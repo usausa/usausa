@@ -71,6 +71,10 @@
           "label": "Smart.Blazor"
         },
         {
+          "name": "Smart-ComponentModel-DataAnnotations",
+          "label": "Smart.ComponentModel.DataAnnotations"
+        },
+        {
           "name": "Smart-Net",
           "label": "Smart.Core"
         },
@@ -142,10 +146,6 @@
         {
           "name": "source-generate-helper",
           "label": "SourceGenerateHelper"
-        },
-        {
-          "name": "vsext-format-xaml",
-          "label": "BeaverKnife.FormatXaml"
         }
       ]
     },
@@ -365,6 +365,15 @@
         {
           "name": "mcp-image-generator",
           "label": "Image generator MCP server"
+        }
+      ]
+    },
+    {
+      "title": ":toolbox: Tool",
+      "repositories": [
+        {
+          "name": "vsext-format-xaml",
+          "label": "BeaverKnife.FormatXaml"
         }
       ]
     },
