@@ -142,6 +142,10 @@
         {
           "name": "source-generate-helper",
           "label": "SourceGenerateHelper"
+        },
+        {
+          "name": "vsext-format-xaml",
+          "label": "BeaverKnife.FormatXaml"
         }
       ]
     },
@@ -159,6 +163,10 @@
         {
           "name": "Rester",
           "label": "Rester"
+        },
+        {
+          "name": "skia-extension",
+          "label": "SkiaExtension"
         },
         {
           "name": "oyster-report",
@@ -199,10 +207,6 @@
         {
           "name": "clam-chart",
           "label": "ClamChart"
-        },
-        {
-          "name": "skia-extension",
-          "label": "SkiaExtension"
         },
         {
           "name": "mini-data-profiler",

@@ -44,6 +44,7 @@
 [![AmazonLambdaExtension](https://usausa.github.io/usausa/repo/amazon-lambda-extension.svg)](https://github.com/usausa/amazon-lambda-extension)
 [![AzureFunctionsExtension](https://usausa.github.io/usausa/repo/azure-functions-extension.svg)](https://github.com/usausa/azure-functions-extension)
 [![SourceGenerateHelper](https://usausa.github.io/usausa/repo/source-generate-helper.svg)](https://github.com/usausa/source-generate-helper)
+[![BeaverKnife.FormatXaml](https://usausa.github.io/usausa/repo/vsext-format-xaml.svg)](https://github.com/usausa/vsext-format-xaml)
 
 # :wrench: Helper
 
