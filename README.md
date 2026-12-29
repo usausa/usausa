@@ -49,6 +49,8 @@
 # :toolbox: Tool
 
 [![BeaverKnife.FormatXaml](https://usausa.github.io/usausa/repo/vsext-format-xaml.svg)](https://github.com/usausa/vsext-format-xaml)
+[![BeaverKnife.FormatSql](https://usausa.github.io/usausa/repo/vsext-format-sql.svg)](https://github.com/usausa/vsext-format-sql)
+[![BeaverKnife.ExecuteSql](https://usausa.github.io/usausa/repo/vsext-execute-sql.svg)](https://github.com/usausa/vsext-execute-sql)
 
 # :wrench: Helper
 

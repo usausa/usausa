@@ -150,6 +150,23 @@
       ]
     },
     {
+      "title": ":toolbox: Tool",
+      "repositories": [
+        {
+          "name": "vsext-format-xaml",
+          "label": "BeaverKnife.FormatXaml"
+        },
+        {
+          "name": "vsext-format-sql",
+          "label": "BeaverKnife.FormatSql"
+        },
+        {
+          "name": "vsext-execute-sql",
+          "label": "BeaverKnife.ExecuteSql"
+        }
+      ]
+    },
+    {
       "title": ":wrench: Helper",
       "repositories": [
         {
@@ -365,15 +382,6 @@
         {
           "name": "mcp-image-generator",
           "label": "Image generator MCP server"
-        }
-      ]
-    },
-    {
-      "title": ":toolbox: Tool",
-      "repositories": [
-        {
-          "name": "vsext-format-xaml",
-          "label": "BeaverKnife.FormatXaml"
         }
       ]
     },
